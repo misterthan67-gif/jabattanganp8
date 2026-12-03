@@ -55,7 +55,6 @@
       to { transform: rotate(360deg); }
     }
 
-    /* Wadah pemotong banner Google Apps Script */
     .frame-wrapper {
       width: 100%;
       height: 100%;
@@ -65,9 +64,9 @@
 
     #app-frame {
       width: 100%;
-      /* Tinggi disesuaikan menjadi 26px agar hanya memotong banner Google tanpa memotong header */
-      height: calc(100% + 26px);
-      margin-top: -26px;
+      /* Menggunakan margin-top -20px agar banner Google tersembunyi namun seluruh logo dan teks JABAT TANGAN 8 utuh */
+      height: calc(100% + 20px);
+      margin-top: -20px;
       border: none;
       display: block;
     }
@@ -82,7 +81,7 @@
     <p style="font-size: 0.88rem; color: #ccfbf1; margin-top: 0.35rem;">SMP Negeri 8 Kota Malang • Memuat layanan pengaduan...</p>
   </div>
 
-  <!-- Bingkai Aplikasi Utama (Tanpa Banner Google) -->
+  <!-- Bingkai Aplikasi Utama -->
   <div class="frame-wrapper">
     <iframe 
       id="app-frame" 
